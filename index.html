@@ -186,11 +186,11 @@ body{color:var(--ink);background:#fff}
  .nav>.menu-item>.submenu{position:absolute;top:calc(100% - 4px);left:0;min-width:248px;padding:8px;background:#fff;border:1px solid #e7e1da;border-radius:14px;box-shadow:0 16px 40px #0000001c;z-index:60}
  .nav .menu-item:hover>.submenu,.nav .menu-item:focus-within>.submenu{display:grid;gap:2px}
  .nav .submenu .menu-item{position:relative}
- .nav .submenu .submenu{position:absolute;top:-8px;left:calc(100% - 8px);min-width:210px}
+ .nav .submenu .submenu{position:absolute;top:0;left:calc(100% + 13px);min-width:236px;padding:8px;background:#ffffff;border:1px solid #e7e1da;border-radius:14px;box-shadow:0 16px 40px #0000001c;z-index:70}
+ .nav .submenu .submenu::before{content:"";position:absolute;top:0;bottom:0;right:100%;width:14px}
  .nav .submenu a{display:block;padding:10px 12px;border-radius:8px;font-size:14px;font-weight:650;white-space:nowrap}
  .nav .submenu a:hover,.nav .submenu a:focus-visible{background:#f8f5f1}
  .nav>.menu-item:nth-child(2)>.submenu{left:auto;right:0}
- .nav>.menu-item:nth-child(2)>.submenu .submenu{left:auto;right:calc(100% - 8px)}
 }
 @media(min-width:900px) and (max-width:1120px){
  .nav>.menu-item>.menu-row>a{padding:8px 7px;font-size:13.5px}
